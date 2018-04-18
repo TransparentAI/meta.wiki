@@ -1,0 +1,1 @@
+https://github.com/allegory-of-the-ai/brainstorming/wiki/Transparent-Models
