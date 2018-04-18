@@ -33,3 +33,10 @@
 
 ### what's the market?
 not sure how this one is relevent
+
+## Tips and Pointers
+ * http://www.noelrappin.com/railsrx/2014/1/18/conference-prompts-or-how-to-submit-proposals-and-influence-people
+ * http://www.noelrappin.com/railsrx/2014/3/17/what-i-learned-from-reading-429-conference-proposals
+ * http://www.sarahmei.com/blog/2014/04/07/what-your-conference-proposal-is-missing/
+ * https://www.usenix.org/blog/how-write-talk-proposal
+ * http://www.oreilly.com/conferences/sample_proposals.html
