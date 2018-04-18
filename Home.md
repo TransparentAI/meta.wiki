@@ -12,13 +12,6 @@ Where the data show (generally, but we need more use cases):
 * parameter influence on weights in the final prediction (eg, graph/network visualizations)
 * layer transformation (eg image heatmaps per epoch)
 
-## Format
-
-### what's the book about?
-### who is our reader?
-### why do they care?
-### what's the market?
-
 ## Finding Collaborators
 
 While I'm happy to own the proposal, I see my role more as a facilitator/content integrator (generating content where appropriate). My contribution is the story telling, making it relevant/approachable to the target audience -- I need collaborators with more domain-specific expertise.
