@@ -91,7 +91,15 @@ not sure how this one is relevent
 
 ## Draft
 
-Programmers, data scientists, and business decision-makers working with AI (or considering it) are limited by their narrow STEM-education scope when facing problems that have real human impacts. In a society where AI is misunderstood and over-hyped, interdisciplinary collaboration is a necessary condition of creating trustworthy AI. Drawing inspiration from AI visualization methods used in the humanities and social sciences, I will walk through research examples that illustrate how to introspect and human-augment AI, going far beyond a black-box magic 8-ball prediction.
+### Abstract
+
+Programmers, data scientists, and business decision-makers working with AI (or considering it) are limited by their narrow STEM-focused scope when facing problems that have real human impacts. In a society where AI is misunderstood and over-hyped, interdisciplinary collaboration is a necessary condition of creating trustworthy AI. Drawing inspiration from AI visualization methods used in the humanities and social sciences, I will walk through research examples that illustrate how to introspect and human-augment AI, going far beyond a black-box magic 8-ball prediction.
+
+### Description
+
+Trustworthy AI requires more than solving technical problems. The social sciences and humanities provide a framework for understanding the ambiguous factors influencing your predictions, and the potential human impacts that must be accounted for. I will show examples of how the new field of Computational Folkloristics is using AI to augment anthropological research. I will also introduce the Local Interpretable Model-Agnostic Explanations (LIME) and High-Precision Model-Agnostic Explanations (Anchors) techniques for explaining AI predictions. 
+
+
 
 ## Tips and Pointers
  * http://www.noelrappin.com/railsrx/2014/1/18/conference-prompts-or-how-to-submit-proposals-and-influence-people
