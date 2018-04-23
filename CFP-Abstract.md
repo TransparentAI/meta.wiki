@@ -1,21 +1,19 @@
 ## Pointers
 
- * clearly identify your topic, be respectful of everyone, be interesting, and don’t pitch your company
+ * WHY
+   * Imagine the decision to see your talk - your talk is on the schedule, but the presenter is someone else. You’ve decided to go, and you really want your lunch friends to come with you. How would you convince them to go? Why should they be interested?
+ * WHO
   * Who is the audience for this? It often helps to think of one specific person that you'd like to talk to.
- * Is there a story here? What is the beginning, the middle, and the end?
- * If a person watches this talk, what will they be able to do after the talk that they would not have been able to do before? 
- * Rule One: The person reading these submissions is always looking for a way to save time. Don't give them a reason to reject you out of hand.
- * Make sure you specify: a) who the audience is, b) what they should expect, c) what they will learn.
- * For a long time I was afraid to give out details of my talk in the abstract for fear of "giving stuff away". That was a bad idea. You need to give people an idea of what to expect.
+  * Imagine who will be at the conference - Where are they from? What are they talking about?
+ * WHAT
+  * What the audience should expect
+  * What the audience will learn
+  * Tell a story - Is there a story here? What is the beginning, the middle, and the end?
+  * If a person watches this talk, what will they be able to do after the talk that they would not have been able to do before? 
+ * Meta
+   * Rule One: The person reading these submissions is always looking for a way to save time. Don't give them a reason to reject you out of hand.
  * You don't have to explain why you are an expert, but if you have a particular reason why you might have insight into the subject, mention it. This reason is not at all limited to you having vast experience on the topic.
- * LACK OF DETAIL OR VAGUE AUDIENCE - Leaving out trivial details such as: "What is X?", "Why is it important?", "What will I learn about X?"
- * Think about what you would tell somebody to convince them that they needed to see your talk. Include that.
- * Step 1. Imagine who will be at the conference - Where are they from? What are they talking about?
- * Step 2. Imagine the decision to see your talk - your talk is on the schedule, but the presenter is someone else. You’ve decided to go, and you really want your lunch friends to come with you. How would you convince them to go? Why should they be interested?
- * Step 3. Capture that excitement in your proposal
- * Protip: Tell a story
- * Protip: Don’t bury the lead - Don’t hide the fundamental “Why?” 
-
+ * LACK OF DETAIL OR VAGUE AUDIENCE - Leaving out details such as: "What is X?", "Why is it important?", "What will I learn about X?"
 
 ### what's the talk about?
 
