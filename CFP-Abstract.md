@@ -89,6 +89,10 @@ If a person watches this talk, what will they be able to do after the talk that 
 ### what's the market?
 not sure how this one is relevent
 
+## Draft
+
+Programmers, data scientists, and business decision-makers working with AI (or considering it) are limited by their narrow STEM-education scope when facing problems that have real human impacts. In a society where AI is misunderstood and over-hyped, interdisciplinary collaboration is a necessary condition of creating trustworthy AI. Drawing inspiration from AI visualization methods used in the humanities and social sciences, I will walk through research examples that illustrate how to introspect and human-augment AI, going far beyond a black-box magic 8-ball prediction.
+
 ## Tips and Pointers
  * http://www.noelrappin.com/railsrx/2014/1/18/conference-prompts-or-how-to-submit-proposals-and-influence-people
  * http://www.noelrappin.com/railsrx/2014/3/17/what-i-learned-from-reading-429-conference-proposals
