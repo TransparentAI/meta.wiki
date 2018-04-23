@@ -15,6 +15,39 @@
  * You don't have to explain why you are an expert, but if you have a particular reason why you might have insight into the subject, mention it. This reason is not at all limited to you having vast experience on the topic.
  * LACK OF DETAIL OR VAGUE AUDIENCE - Leaving out details such as: "What is X?", "Why is it important?", "What will I learn about X?"
 
+## WHY
+
+ * AI requires us to completely rethink how we approach technology.
+ * AI is misunderstood and over-hyped -> AI can cause real harm leveraged irresponsibly
+   * short term, Businesses could lose money and reputation
+   * Industry wants a magic 8-ball
+ * Too much focus on STEM - we need social science, the arts, and the humanities to guide us
+   * Social science + humanities - methodology for dealing with ambiguous questions and framing inquiry with no answer (what is art? what is beauty?) + leverage AI towards a more altruistic goal of understanding ourselves
+   * Arts - creation of a new symbolic framework to integrate this new paradigm; imagine possibilities, see connections we might have missed
+ * Industry can start by learning how Social Science uses AI
+
+## WHO
+
+ * Programmers and data scientists who have only studied math/engineering
+ * Decision-makers thinking about using AI services or building them
+ * Non-traditional tech folks who may be undervalued (or feel undervalued)
+
+## WHAT
+
+### Key Topics
+
+ * Introduce AI concepts at a high level, limitations and ideal use cases, including Typical industry examples (hot dog or not)
+ * Show how AI has been used in Folkloristics with an emphasis on model transparency, human augmentation, and reproducibility
+ * Anchors - how to get transparency
+ * Calls to action:
+    * if you don't read academic papers and you work in AI, you need to start.
+    * Read more papers from non-computer science folks -- how are other industries using AI?
+    * Collaborate with people from other fields. If you are using AI that impacts peoples lives, your team should include at least one of each: social scientist (data literacy), philosopher (ethics), and artist (challenge assumptions).
+
+### Takeaway
+If a person watches this talk, what will they be able to do after the talk that they would not have been able to do before? 
+
+## Brain Dump
 ### what's the talk about?
 
  * A cross-discipline approach to AI that considers the human factors considered in Social Science and Humanities is essential for responsible and ethical innovation and widespread adoption of AI technology.
