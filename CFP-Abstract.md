@@ -3,13 +3,13 @@
  * WHY
    * Imagine the decision to see your talk - your talk is on the schedule, but the presenter is someone else. You’ve decided to go, and you really want your lunch friends to come with you. How would you convince them to go? Why should they be interested?
  * WHO
-  * Who is the audience for this? It often helps to think of one specific person that you'd like to talk to.
-  * Imagine who will be at the conference - Where are they from? What are they talking about?
+   * Who is the audience for this? It often helps to think of one specific person that you'd like to talk to.
+   * Imagine who will be at the conference - Where are they from? What are they talking about?
  * WHAT
-  * What the audience should expect
-  * What the audience will learn
-  * Tell a story - Is there a story here? What is the beginning, the middle, and the end?
-  * If a person watches this talk, what will they be able to do after the talk that they would not have been able to do before? 
+   * What the audience should expect
+   * What the audience will learn
+   * Tell a story - Is there a story here? What is the beginning, the middle, and the end?
+   * If a person watches this talk, what will they be able to do after the talk that they would not have been able to do before? 
  * Meta
    * Rule One: The person reading these submissions is always looking for a way to save time. Don't give them a reason to reject you out of hand.
  * You don't have to explain why you are an expert, but if you have a particular reason why you might have insight into the subject, mention it. This reason is not at all limited to you having vast experience on the topic.
