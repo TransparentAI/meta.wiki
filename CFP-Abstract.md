@@ -15,6 +15,15 @@
  * You don't have to explain why you are an expert, but if you have a particular reason why you might have insight into the subject, mention it. This reason is not at all limited to you having vast experience on the topic.
  * LACK OF DETAIL OR VAGUE AUDIENCE - Leaving out details such as: "What is X?", "Why is it important?", "What will I learn about X?"
 
+### Example
+
+DESCRIPTION New analysts or engineers are often lost when textbook approaches fail on real world data. Drawing inspiration from problem solving techniques in mathematics and physics, we will walk through examples that illustrate how come up with creative solutions and solve real world problems with data.
+
+The abstract provides additional concrete details on what will be covered
+ABSTRACT Practical problem solving with data involves more than just visualization or applying the latest machine learning techniques. Intuition, domain knowledge, and reasonable approximations can mean the difference between a successful model and a catastrophic failure. We'll dive into some best practices I've extracted from solving real world problems like computing trending topics, finding related searches, cleaning election data, and ranking experts on social networks. 
+
+New analysts or engineers are often lost when textbook approaches fail on real world data. Drawing inspiration from problem solving techniques in mathematics and physics, we will walk through examples that illustrate how come up with creative solutions and solve problems with big data.
+
 ## WHY
 
  * AI requires us to completely rethink how we approach technology.
